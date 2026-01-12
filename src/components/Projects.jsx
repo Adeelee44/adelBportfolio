@@ -17,7 +17,7 @@ const Projects = () => {
       title: 'mobouzoubaa.art - Portfolio + Dashboard',
       description: 'Personal portfolio website for a professional artist featuring dynamic painting gallery, biography section, and contact form. Built with React and deployed on Vercel.',
       tech: ['React', 'JavaScript', 'CSS', 'LocalStorage', 'Vercel'],
-      github: 'https://github.com/yourusername/mobouzoubaa',
+      github: 'https://github.com/Adeelee44/mobouzoubaa',
       live: 'https://mobouzoubaa.art',
       status: 'live',
       image: `${import.meta.env.BASE_URL}images/projects/mobouzoubaa.png`
@@ -102,6 +102,17 @@ const Projects = () => {
                 <span className="text-gray-500 text-sm italic">Coming Soon</span>
               ) : (
                 <>
+                  {project.github && (
+                    <a
+                      href={project.github}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="flex items-center gap-2 text-gray-600 hover:text-gray-900 transition-colors text-sm"
+                    >
+                      <Github size={18} />
+                      <span>Source Code</span>
+                    </a>
+                  )}
                   {project.live && (
                     <a
                       href={project.live}
